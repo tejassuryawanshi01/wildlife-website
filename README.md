@@ -1,33 +1,93 @@
-# Wildlife Website
+# Wildlife Website 🦁
 
-A final project website showcasing wildlife, habitats, conservation efforts, and animal galleries.
+A responsive wildlife awareness website developed using HTML, CSS, JavaScript, Bootstrap, and PHP. The project aims to educate users about wildlife species, their habitats, biodiversity, and the importance of wildlife conservation.
 
-## Features
+## 🌟 Features
 
-- Homepage with wildlife highlights
-- Species information pages
-- Habitat and conservation sections
-- Responsive layout for desktop and mobile
-- Image gallery for animals
+* Responsive and user-friendly design
+* Information about various wildlife species
+* Dedicated sections for:
 
-## Installation
+  * Mammals
+  * Birds
+  * Reptiles
+  * Aquatic Animals
+  * Insects
+* Wildlife sanctuary information
+* Image gallery
+* About Us page
+* Contact page
+* Reusable PHP components (Header & Footer)
 
-1. Clone the repository.
-2. Open the project folder.
-3. Launch `index.html` in a web browser.
+## 🛠️ Technologies Used
 
-## Usage
+* HTML5
+* CSS3
+* Bootstrap 5
+* JavaScript
+* PHP
 
-- Navigate through the menu to view different wildlife sections.
-- Read about species and conservation efforts.
-- View photo galleries and habitat descriptions.
+## 📂 Project Structure
 
-## Technologies
+```text
+Final-project-wildlife-website/
+│
+├── index.php
+├── about.php
+├── contact.php
+├── gallery.php
+├── sanctuary.php
+├── animalinfo.php
+├── header.php
+├── footer.php
+├── css/
+├── js/
+├── images/
+├── mammals/
+├── birds/
+├── reptiles/
+├── aquatic/
+└── insects/
+```
 
-- HTML
-- CSS
-- JavaScript
+## 🚀 Getting Started
 
-## Notes
+### Clone the Repository
 
-This README provides a short overview of the wildlife website project and its main sections.
+```bash
+git clone https://github.com/tejassuryawanshi01/Final-project-wildlife-website.git
+```
+
+### Run Locally
+
+1. Install XAMPP or any PHP server.
+2. Move the project folder to the `htdocs` directory.
+3. Start Apache from the XAMPP Control Panel.
+4. Open your browser and visit:
+
+```text
+http://localhost/Final-project-wildlife-website
+```
+
+## 🎯 Project Objective
+
+The objective of this project is to spread awareness about wildlife conservation and provide educational information about different animal species and their natural habitats through an interactive web platform.
+
+
+## 🔮 Future Enhancements
+
+* Advanced search functionality
+* Wildlife news section
+* Admin dashboard
+* Online wildlife awareness campaigns
+* Interactive maps for wildlife sanctuaries
+
+## 👨‍💻 Author
+
+**Tejas Suryawanshi**
+
+GitHub: https://github.com/tejassuryawanshi01
+
+## 📄 License
+
+This project was developed for educational and academic purposes.

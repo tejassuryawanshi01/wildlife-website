@@ -90,4 +90,4 @@ GitHub: https://github.com/tejassuryawanshi01
 
 ## 📄 License
 
-This project was developed for educational and academic purposes
+This project was developed for educational and academic purposes.
